@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ร้านเบเกอรี่ อศน. - Soft & Sweet Bakery</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- ฟอนต์ Kanit เรียบง่าย สไตล์มินิมอล -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. Header (มินิมอลชมพูอ่อน) -->
+    <header class="main-header">
+        <div class="logo-container">
+            <span class="logo-icon">🍰</span>
+            <h1>เบเกอรี่ อศน.</h1>
+        </div>
+        <p class="slogan">ความสุขละมุนในทุกคำ อบสดใหม่สไตล์มินิมอล</p>
+    </header>
+
+    <!-- 2. Navigation -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#home">หน้าแรก</a></li>
+            <li><a href="#products">เมนูสินค้า</a></li>
+            <li><a href="#promotions">โปรโมชั่น</a></li>
+            <li><a href="#reviews">รีวิวลูกค้า</a></li>
+            <li><a href="#contact">ติดต่อเรา</a></li>
+        </ul>
+    </nav>
+
+    <!-- 3. Hero Banner -->
+    <section id="home" class="hero-banner">
+        <div class="hero-content">
+            <h2>Minimal & Sweet Homemade</h2>
+            <p>สัมผัสรสชาติเค้กน่ารักและมาการองพรีเมียม อบสดใหม่ทุกวัน</p>
+            <a href="#products" class="btn-primary">สั่งซื้อเลย</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- 4. ข้อความแนะนำร้าน -->
+        <section class="about-us">
+            <h2>เกี่ยวกับร้านเบเกอรี่ อศน.</h2>
+            <p>
+                ยินดีต้อนรับสู่ <strong>"ร้านเบเกอรี่ อศน."</strong> ร้านขนมหวานสไตล์มินิมอลที่พร้อมส่งมอบความสุขผ่านขนมเบเกอรี่หน้าตาน่ารักและรสชาติกลมกล่อม ละมุนลิ้น เราพิถีพิถันคัดสรรวัตถุดิบชั้นดี ทั้งเนยสดแท้ แป้งนำเข้า และผลไม้สด ครีเอตเป็นเมนูเค้กตกแต่งสไตล์เกาหลีสุดคิวท์ และมาการองกรอบนอกนุ่มในสอดไส้ฉ่ำๆ อบสดใหม่จากเตาทุกวัน เพื่อให้ทุกช่วงเวลาหวานๆ ของคุณเต็มไปด้วยความประทับใจและความอร่อยที่ลงตัวที่สุด
+            </p>
+        </section>
+
+        <!-- 5. Product Cards (เน้นเค้กน่ารักๆ และมาการอง) -->
+        <section id="products" class="product-section">
+            <h2 class="section-title">เมนูแนะนำน่ารักๆ</h2>
+            <div class="product-grid">
+                <!-- Card 1: เค้กเกาหลีมินิมอล -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1535141192574-5d4897c13136?auto=format&fit=crop&w=500&q=80" alt="เค้กมินิมอลสตรอว์เบอร์รี">
+                    <div class="card-body">
+                        <h3>เค้กมินิมอลสตรอว์เบอร์รี</h3>
+                        <p>เค้กสไตล์เกาหลีน่ารัก แต่งหน้าด้วยวิปครีมนุ่มละมุนและสตรอว์เบอร์รีสด</p>
+                        <span class="price">95 บาท</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: มาการองสีพาสเทล -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=500&q=80" alt="พาสเทลมาการองเซ็ต">
+                    <div class="card-body">
+                        <h3>พาสเทลมาการอง (4 ชิ้น)</h3>
+                        <p>มาการองสไตล์ฝรั่งเศสสีพาสเทลน่ารัก สอดไส้ครีมผลไม้และราสเบอร์รี</p>
+                        <span class="price">120 บาท</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: คัพเค้กน่ารัก -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&w=500&q=80" alt="พิงค์เบอร์รีคัพเค้ก">
+                    <div class="card-body">
+                        <h3>พิงค์เบอร์รีคัพเค้ก</h3>
+                        <p>คัพเค้กเนื้อนุ่ม แต่งหน้าด้วยครีมชีสสีชมพูพาสเทลหวานน่ารัก</p>
+                        <span class="price">65 บาท</span>
+                    </div>
+                </div>
+
+                <!-- Card 4: มาการองราสเบอร์รี -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1570476922354-81227cdbb76c?auto=format&fit=crop&w=500&q=80" alt="พิงค์มาการองโรส">
+                    <div class="card-body">
+                        <h3>พิงค์มาการองกุหลาบ</h3>
+                        <p>มาการองสีชมพูอ่อน หอมกลิ่นกุหลาบและไส้ลิ้นจี่หวานละมุน</p>
+                        <span class="price">35 บาท/ชิ้น</span>
+                    </div>
+                </div>
+
+                <!-- Card 5: บาสก์ชีสเค้กหน้าไหม้ -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=500&q=80" alt="มินิชีสเค้ก">
+                    <div class="card-body">
+                        <h3>มินิพรีเมียมชีสเค้ก</h3>
+                        <p>ชีสเค้กเนื้อเนียนนุ่ม ท็อปด้วยสตรอว์เบอร์รีสด รสชาติกลมกล่อม</p>
+                        <span class="price">89 บาท</span>
+                    </div>
+                </div>
+
+                <!-- Card 6: เค้กช็อกโกแลตสตรอว์เบอร์รี -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=500&q=80" alt="ช็อกโกเบอร์รีมินิมอลเค้ก">
+                    <div class="card-body">
+                        <h3>ช็อกโกเบอร์รีมินิมอลเค้ก</h3>
+                        <p>เค้กช็อกโกแลตเข้มข้น แต่งหน้าด้วยวิปครีมชมพูและลูกสตรอว์เบอร์รี</p>
+                        <span class="price">99 บาท</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. ตารางโปรโมชั่น -->
+        <section id="promotions" class="promo-section">
+            <h2 class="section-title">โปรโมชั่นประจำเดือน</h2>
+            <div class="table-responsive">
+                <table class="promo-table">
+                    <thead>
+                        <tr>
+                            <th>ลำดับ</th>
+                            <th>รายการโปรโมชั่น</th>
+                            <th>เงื่อนไขการใช้สิทธิ์</th>
+                            <th>ระยะเวลา</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>เซ็ตมาการองหวานใจ</td>
+                            <td>ซื้อมาการอง 5 ชิ้น แถมฟรี 1 ชิ้นทันที</td>
+                            <td>ตลอดเดือนนี้</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>ส่วนลดวันเกิด 15%</td>
+                            <td>แสดงบัตรประชาชนในเดือนเกิด รับส่วนลดเค้กปอนด์มินิมอล</td>
+                            <td>ตลอดปี 2026</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Set Mini Sweet 99.-</td>
+                            <td>มาการอง 2 ชิ้น + ชาไทเปชมพูพาสเทล 1 แก้ว</td>
+                            <td>ทุกวัน 10:00 - 14:00 น.</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>แถมฟรี! สติกเกอร์มินิมอล</td>
+                            <td>เมื่อซื้อสินค้าในร้านครบ 250 บาทขึ้นไป</td>
+                            <td>เฉพาะวันเสาร์-อาทิตย์</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>สะสมแต้มแลกเค้กฟรี</td>
+                            <td>ครบทุก 50 บาท รับ 1 แต้ม (ครบ 10 แต้ม แลกเค้กมินิมอล 1 ชิ้น)</td>
+                            <td>ไม่จำกัดหมดอายุ</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 7. รีวิวลูกค้า -->
+        <section id="reviews" class="review-section">
+            <h2 class="section-title">รีวิวจากลูกค้าคนพิเศษ</h2>
+            <div class="review-grid">
+                <div class="review-card">
+                    <p>"มาการองร้านนี้น่ารักมากค่ะ สีพาสเทลหวานๆ รสชาติอร่อยไม่หวานเกินไป แพ็กเกจจิ้งมินิมอลถูกใจมากค่ะ"</p>
+                    <strong>- คุณมินตรา</strong>
+                </div>
+                <div class="review-card">
+                    <p>"สั่งเค้กมินิมอลวันเกิดให้แฟน แฟนชอบมากครับ งานประณีต สดใหม่ ครีมนุ่มอร่อยมากครับ"</p>
+                    <strong>- คุณธนกฤต</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Contact Form -->
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">ติดต่อเรา / สั่งจองเค้ก</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="fullname">ชื่อ-นามสกุล:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="กรอกชื่อ-นามสกุลของคุณ" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">เบอร์โทรศัพท์:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="08X-XXX-XXXX" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">อีเมล:</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">เรื่องที่ต้องการติดต่อ:</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">-- กรุณาเลือกรายการ --</option>
+                        <option value="order">สั่งจองเค้กมินิมอล / มาการอง</option>
+                        <option value="promotion">สอบถามโปรโมชั่น</option>
+                        <option value="feedback">ติชมการบริการ</option>
+                        <option value="other">เรื่องอื่นๆ</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">รายละเอียดเพิ่มเติม:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="ระบุรายละเอียด เช่น ข้อความบนเค้ก หรือวันที่ต้องการรับขนม..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">ส่งข้อความ</button>
+            </form>
+        </section>
+    </div>
+
+    <!-- 9. Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <h3>ร้านเบเกอรี่ อศน. 💕</h3>
+            <p>📍 ที่อยู่: 123/45 ถนนมิตรภาพ อ.เมือง จ.นครราชสีมา 30000</p>
+            <p>📞 เบอร์โทรศัพท์: 044-123-4567 | 📱 Line: @bakery_asn</p>
+            <p>⏰ เปิดให้บริการทุกวัน: 08:00 - 18:00 น.</p>
+            <hr>
+            <p class="copyright">&copy; 2026 Bakery ASN. All Rights Reserved. | จัดทำโดย นักศึกษา ปวส.2 ทด.2</p>
+        </div>
+    </footer>
+
+</body>
+</html>
