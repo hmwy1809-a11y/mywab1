@@ -1,0 +1,392 @@
+/* --- Global Styles & Minimal Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: #fdfafb; /* ขาวอมชมพูละมุน */
+    color: #635359;
+    line-height: 1.6;
+    font-weight: 300;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2.section-title {
+    text-align: center;
+    color: #e08298; /* ชมพูซอฟต์มินิมอล */
+    margin-bottom: 30px;
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* --- 1. Header --- */
+.main-header {
+    background-color: #ffffff;
+    padding: 25px 0 15px;
+    text-align: center;
+    border-bottom: 1px solid #f7e1e6;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.logo-icon {
+    font-size: 1.8rem;
+}
+
+.main-header h1 {
+    color: #d87085;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.slogan {
+    color: #d192a0;
+    font-size: 0.88rem;
+    margin-top: 4px;
+}
+
+/* --- 2. Navigation --- */
+.navbar {
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #f7e1e6;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    display: block;
+    padding: 12px 22px;
+    color: #7d6b72;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.25s ease;
+}
+
+.navbar a:hover {
+    color: #d87085;
+    background-color: #fff0f3;
+}
+
+/* --- 3. Hero Banner --- */
+.hero-banner {
+    background: linear-gradient(rgba(255, 240, 243, 0.65), rgba(255, 240, 243, 0.65)), url('https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h2 {
+    font-size: 2.2rem;
+    color: #874956;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.hero-content p {
+    font-size: 1rem;
+    color: #614048;
+    margin-bottom: 22px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 10px 28px;
+    background-color: #e08298;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #cb6b82;
+    box-shadow: 0 4px 12px rgba(224, 130, 152, 0.3);
+}
+
+/* --- 4. About Us --- */
+.about-us {
+    background: #ffffff;
+    padding: 30px;
+    margin: 35px 0;
+    border-radius: 16px;
+    border: 1px solid #fce8ec;
+    box-shadow: 0 4px 15px rgba(224, 130, 152, 0.05);
+    text-align: center;
+}
+
+.about-us h2 {
+    color: #e08298;
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.about-us p {
+    font-size: 0.95rem;
+    color: #6e5e64;
+}
+
+/* --- 5. Product Cards --- */
+.product-section {
+    margin: 40px 0;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 22px;
+}
+
+.product-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #fce8ec;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(224, 130, 152, 0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-body h3 {
+    font-size: 1.1rem;
+    color: #5c4850;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.card-body p {
+    font-size: 0.88rem;
+    color: #8c7981;
+    margin-bottom: 16px;
+    flex-grow: 1;
+}
+
+.card-body .price {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #d87085;
+    background-color: #fff0f3;
+    padding: 4px 12px;
+    border-radius: 12px;
+    align-self: flex-start;
+}
+
+/* --- 6. Table Promotion --- */
+.promo-section {
+    margin: 40px 0;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.promo-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #fce8ec;
+}
+
+.promo-table th, .promo-table td {
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #fce8ec;
+}
+
+.promo-table th {
+    background-color: #fff0f3;
+    color: #d87085;
+    font-weight: 500;
+}
+
+.promo-table tbody tr:hover {
+    background-color: #fdf5f7;
+}
+
+/* --- 7. Review Section --- */
+.review-section {
+    margin: 40px 0;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.review-card {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #fce8ec;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.review-card p {
+    font-size: 0.9rem;
+    color: #6e5e64;
+    font-style: italic;
+}
+
+.review-card strong {
+    display: block;
+    margin-top: 10px;
+    color: #e08298;
+    font-size: 0.85rem;
+    font-style: normal;
+}
+
+/* --- 8. Contact Form --- */
+.contact-section {
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 16px;
+    border: 1px solid #fce8ec;
+    margin: 40px 0;
+}
+
+.contact-form {
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    color: #6b575f;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #f5d6dc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    background-color: #fdfafb;
+    color: #555;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #e08298;
+    background-color: #ffffff;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 11px;
+    background-color: #e08298;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #cb6b82;
+}
+
+/* --- 9. Footer --- */
+.main-footer {
+    background-color: #ffffff;
+    color: #7a6870;
+    padding: 30px 20px 20px;
+    text-align: center;
+    border-top: 1px solid #f7e1e6;
+}
+
+.footer-content h3 {
+    color: #e08298;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    margin: 4px 0;
+    font-size: 0.88rem;
+}
+
+.main-footer hr {
+    margin: 18px 0;
+    border: 0;
+    border-top: 1px solid #fce8ec;
+}
+
+.copyright {
+    font-size: 0.8rem;
+    color: #a39299;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h2 {
+        font-size: 1.6rem;
+    }
+
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+}
